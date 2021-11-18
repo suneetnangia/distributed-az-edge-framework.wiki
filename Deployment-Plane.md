@@ -1,1 +1,0 @@
-Guiding principle for workload deployment is to avoid multiple planes i.e. when edge workloads are deployed on K8s, they must follow K8s native way of deployment and avoid any additional deployment channel/plane.
