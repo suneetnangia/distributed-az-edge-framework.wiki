@@ -1,2 +1,5 @@
 Guiding principle for workload deployment is to avoid multiple planes i.e. when edge workloads are deployed on K8s, they must follow K8s native way of deployment and avoid any additional deployment channel/plane.
+
 A related aspect of deployment plane is called service composition, it allows us to configure multiple edge compute modules with their respective configurations and define how they interact with each other to form a business service/function.
+
+Another important factor which also plays role here is called desired state and its drift management. We would like to ensure once the configuration of the edge workload is defined (in cloud/locally), it is maintained on the cluster.
