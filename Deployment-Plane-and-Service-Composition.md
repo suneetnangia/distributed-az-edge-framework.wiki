@@ -7,3 +7,6 @@ Azure Arc's Flux operator could be one of the solution options for remote deploy
 1. Remote management plane for both edge workloads and K8s cluster.
 2. Outbound only connection from K8s to reduce surface attack area.
 3. Access to K8s cluster in offline mode via industry standard tools like Helm.
+
+Questions:
+1. Should base platform be installed as K8s cluster extension (Arc) eventually? even if it may start as independent helm chart initially.
