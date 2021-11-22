@@ -9,4 +9,4 @@ Azure Arc's Flux operator could be one of the solution options for remote deploy
 3. Access to K8s cluster in offline mode via industry standard tools like Helm.
 
 Questions:
-1. Should base platform be installed as K8s cluster extension (Arc) eventually? even if it may start as independent helm chart initially.
+1. Should base platform be installed as K8s [cluster extension](https://docs.microsoft.com/en-us/azure/azure-arc/kubernetes/conceptual-extensions) (Arc) eventually? even if it may start as independent helm chart initially. 
