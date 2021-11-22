@@ -1,0 +1,1 @@
+Describes device identity aspect of solution.
