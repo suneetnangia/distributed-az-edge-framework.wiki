@@ -1,4 +1,5 @@
 [To Be Fully Automated]
+
 Use the following steps to create AKS cluster:
 
 1. Create AKS cluster in Azure.
