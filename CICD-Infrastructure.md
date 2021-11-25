@@ -7,12 +7,13 @@ Prerequisites for deploying this accelerator on CI/CD AKS cluster:
 3. Install Dapr on AKS as described [here](https://docs.dapr.io/operations/hosting/kubernetes/kubernetes-deploy/#install-with-helm-advanced).
 4. Install Redis on AKS as described [here](https://docs.dapr.io/getting-started/configure-state-pubsub/#create-a-redis-store).
 5. Create a bootstrapping configuration on the cluster:
-> > 1. Create a K8s secret as below:
 
-> > > `kubectl create secret generic iothub-integration-module-secret-seed --from-file=iothubIntegrationModuleDevicePrimaryKey=<path of file containing below text>`:
+   1. Create a K8s secret as below:
 
-> >>  iothubIntegrationModuleDevicePrimaryKey: "\<your device connection string\>"
+      `kubectl create secret generic iothub-integration-module-secret-seed --from-file=iothubIntegrationModuleDevicePrimaryKey=<path of file containing below text>`:
+
+      iothubIntegrationModuleDevicePrimaryKey: "\<your device connection string\>"
 
 6. Create Flux v2 extension AKS cluster, please note [Flux v2 on Azure ARC](https://github.com/Azure/azure-arc-kubernetes-preview) is in private preview currently. Use the following steps to create Flux v2 extension on AKS as part of flux CD configuration:
 
-> > `az k8s-configuration flux create -g <AKS Resource Group> -c <AKS cluster name> -t connectedClusters -n edge-framework-ci-config --namespace edge-framework-ci-ns --scope cluster -u https://github.com/suneetnangia/distributed-az-edge-framework --branch main --kustomization name=flux-kustomization prune=true path=/deployment/flux`
+   `az k8s-configuration flux create -g <AKS Resource Group> -c <AKS cluster name> -t connectedClusters -n edge-framework-ci-config --namespace edge-framework-ci-ns --scope cluster -u https://github.com/suneetnangia/distributed-az-edge-framework --branch main --kustomization name=flux-kustomization prune=true path=/deployment/flux`
