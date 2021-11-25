@@ -1,0 +1,1 @@
+Describes working of OPC UA Publisher Module.
