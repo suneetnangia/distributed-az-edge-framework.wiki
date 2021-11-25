@@ -1,1 +1,0 @@
-Describes application composition model for edge workloads.
