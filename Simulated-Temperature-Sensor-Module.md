@@ -1,0 +1,1 @@
+Describes the working on Simulated Temperature Sensor Module.
