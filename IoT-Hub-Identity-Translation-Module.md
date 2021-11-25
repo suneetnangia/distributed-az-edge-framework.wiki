@@ -1,0 +1,1 @@
+Describes the working on IoT Hub Identity Translation Module.
