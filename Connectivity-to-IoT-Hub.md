@@ -1,1 +1,0 @@
-What are benefits of IoT Hub connectivity.
