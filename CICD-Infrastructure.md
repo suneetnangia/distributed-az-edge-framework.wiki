@@ -1,6 +1,6 @@
 [To Be Fully Automated]
 
-Prerequisites for deploying this accelerator on AKS:
+Prerequisites for deploying this accelerator on CI/CD AKS cluster:
 
 1. Create an AKS cluster in Azure.
 2. Enable Azure ARC integration on it as described [here](https://docs.microsoft.com/en-us/azure/azure-arc/kubernetes/quickstart-connect-cluster?tabs=azure-cli).
