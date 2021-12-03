@@ -12,9 +12,11 @@ Prerequisites for deploying this accelerator on CI/CD AKS cluster:
 
       `kubectl create secret generic data-gateway-module-secrets-seed --from-file=dataGatewaySecrets=<path of file containing below text>`:
 
-      dataGatewayModule.eventHubConnectionString: <Event Hub Connection String with Entity>
-      dataGatewayModule.storageAccountName: <Storage Account Name>
-      dataGatewayModule.storageAccountKey: <Storage Account Key>
+      dataGatewayModule.eventHubConnectionString: \<Event Hub Connection String with Entity\>
+
+      dataGatewayModule.storageAccountName: \<Storage Account Name\>
+
+      dataGatewayModule.storageAccountKey: \<Storage Account Key\>
 
 6. Create Flux v2 extension AKS cluster, please note [Flux v2 on Azure ARC](https://github.com/Azure/azure-arc-kubernetes-preview) is in private preview currently. Use the following steps to create Flux v2 extension on AKS as part of flux CD configuration:
 
