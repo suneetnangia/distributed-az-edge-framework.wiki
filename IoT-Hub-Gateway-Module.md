@@ -1,1 +1,0 @@
-Describes the working on IoT Hub Gateway Module.
