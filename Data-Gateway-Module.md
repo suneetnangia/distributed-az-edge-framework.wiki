@@ -1,0 +1,1 @@
+Describes use of Data Gateway Module.
