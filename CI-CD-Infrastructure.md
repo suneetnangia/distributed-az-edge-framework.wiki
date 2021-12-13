@@ -10,13 +10,22 @@ Prerequisites for deploying this accelerator on CI/CD AKS cluster:
 
    1. Create a K8s secret as below:
 
-      `kubectl create secret generic data-gateway-module-secrets-seed --from-file=dataGatewaySecrets=<path of file containing below text>`:
+      `kubectl create secret generic data-gateway-module-secrets-seed --from-file=dataGatewaySecrets=<path of file containing values.yaml text as below>`:
 
-      dataGatewayModule.eventHubConnectionString: \<Event Hub Connection String with Entity\>
+      \# Simulated Temperature Sensor module settings
 
-      dataGatewayModule.storageAccountName: \<Storage Account Name\>
+      simulatedTemperatureSensorFeedIntervalInMilliseconds: 1000
 
-      dataGatewayModule.storageAccountKey: \<Storage Account Key\>
+      \# Data Gateway module settings
+
+      dataGatewayModule:
+
+         eventHubConnectionString: "replace_with_real_conn_string_at_deploy_time"
+
+         storageAccountName: "replace_with_storage_account_name_at_deploy_time"
+
+         storageAccountKey: "replace_with_storage_account_key_at_deploy_time"
+
 
 6. Create Flux v2 extension AKS cluster, please note [Flux v2 on Azure ARC](https://github.com/Azure/azure-arc-kubernetes-preview) is in private preview currently. Use the following steps to create Flux v2 extension on AKS as part of flux CD configuration:
 
