@@ -1,7 +1,7 @@
 Depending upon the context, there is a possibility of deploying the solution in different ways.
 
 ## Release Deployment
-This deploys the pre-built components from the latest release of the solution. It is assumed in that user will have the core infrastructure ready to deploy the solution components, this core infrastructure includes:
+This deploys the pre-built components from the latest release of the solution. It is expected that user will have the core infrastructure ready to deploy the solution components, this core infrastructure includes:
 
 1. Kubernetes Cluster
 2. Installed Kubectl and Helm clients, connected to the Kubernetes cluster.
