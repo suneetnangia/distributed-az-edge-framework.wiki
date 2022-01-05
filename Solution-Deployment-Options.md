@@ -10,17 +10,14 @@ We deploy the solution as Helm chart package which is available under [releases]
 
 1. Publicly available pre-built Docker images for edge modules/pods.
 2. Arc's Kubernetes bootstrap to connect Kubernetes to Azure Arc control plane for remote management.
+3. Deployment of dependent Helm charts (Dapr and Redis)
+4. Deployment of Azure artifacts/services which include:
+
+   1. Azure Event Hub: to receive telemetry messages from edge modules/pods.
+   2. Azure Storage Account: to store checkpoints for Event Hub receivers.
+   3. Azure Container Registry: to store pre-built Docker images for edge modules/pods in private access mode.
+
+Deployment of the above artifacts require multiple tools, this is where we can attempt to make use of [CNAB bundles and Porter](https://porter.sh/). Porter can package Helm charts, az cmds and other scripts to deploy the solution and its dependencies.
 
 ## Development Environment Deployment
 
-
-## In Azure:
-
-### On AKS
-#### From GitHub
-#### From Helm and CLI
-Steps:
-
-## In Customer's Kubernetes:
-
-### From Helm
