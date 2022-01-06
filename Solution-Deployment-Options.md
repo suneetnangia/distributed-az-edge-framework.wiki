@@ -1,11 +1,21 @@
 Depending upon the context, there is a possibility of deploying the solution in different ways.
 
 ## Release Deployment
-This deploys the pre-built components from the latest release of the solution in GitHub repo. It is expected that user will have the core infrastructure ready to deploy the solution components, this core infrastructure includes:
+This deploys the pre-built components from the latest release of the solution in GitHub repo. 
+
+### Hybrid Scenario
+It is expected that user will have the core infrastructure ready to deploy the solution components, this core infrastructure includes:
 
 1. Kubernetes Cluster
 2. Installed Kubectl and Helm clients, connected to the Kubernetes cluster.
 
+### Azure Only Scenario
+It is expected that we will have the core infrastructure **created via pre-built scripts/packages** to deploy the solution components, this core infrastructure includes:
+
+1. Kubernetes Cluster
+2. Installed Kubectl and Helm clients, connected to the Kubernetes cluster.
+
+### Shared between Hybrid and Azure Only Scenarios
 We deploy the solution as Helm chart package which is available under [releases](https://github.com/suneetnangia/distributed-az-edge-framework/releases) and makes use of the following artifacts:
 
 1. Publicly available pre-built Docker images for edge modules/pods.
